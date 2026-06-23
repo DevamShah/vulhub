@@ -1568,6 +1568,14 @@ dockerfile = {"vulhub/ofbiz:18.12.15" = "base/ofbiz/18.12.15"}
 tags = ["RCE", "SSRF"]
 
 [[environment]]
+name = "Ollama Model Pull Path Traversal Leads to Remote Code Execution"
+cve = ["CVE-2024-37032"]
+app = "Ollama"
+path = "ollama/CVE-2024-37032"
+dockerfile = {"vulhub/ollama:0.1.32" = "base/ollama/0.1.32"}
+tags = ["RCE", "Path Traversal", "LLM"]
+
+[[environment]]
 name = "OpenClaw Cross-Site WebSocket Hijacking"
 cve = ["CVE-2026-25253"]
 app = "OpenClaw"
